@@ -1,8 +1,8 @@
 * [Home](https://github.com/mathisi-io/t24dev/wiki)
 * [Getting started with InfoBasic(jbc)](./Getting-started)
 * Key Features of InfoBasic
-  * [Syntax](./Syntax)
   * [Variables and Data Types](./Variables-and-Data-Types)
+  * [Comments](./Comments)
   * [Assignment and Comparison Operators](./Operators)
   * [Arithmetic Operations](./Arithmetics)
   * [Multi Value](./Multi-value)
