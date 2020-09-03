@@ -1,8 +1,8 @@
 # Variables and Data Types
 
 ## Variables
-No keywords for declaration of variable
-By default all variables have infinite size (limited by memory)
+* No keywords for declaration of variable
+* By default all variables have infinite size (limited by memory)
 
 ## Data Types
 
