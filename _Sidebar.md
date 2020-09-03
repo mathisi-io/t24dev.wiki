@@ -7,6 +7,11 @@
   * [Arithmetic Operations](./Arithmetics)
   * [Multi Value](./Multi-value)
   * [Statements and Functions](./Statements-and-Functions)
+* Control Flow
+  * [If and If...else Statement](./If-Else)
+  * [CASE Statement](./Case)
+  * [Loops: For and While](./Loops)
+  * [GOTO and Labels](./Labels)
 * Subroutines and Functions
   * [Subroutine Vs Functions](./Subroutine-Vs-Functions)
   * [Structure of Subroutine](./Structure-of-Subroutine)
