@@ -19,9 +19,9 @@ CRT name[5]         ;* Smith
 CRT name[-5, 5]     ;* Smith
 ```
 
-### Some built-in functions
+### Built-in functions to work with strings
 
-Below are some samples of how to manipulate strings using in-built functions
+Below are some samples of how to manipulate strings using some built-in functions
 
 ```basic
 name = "John Smith"
