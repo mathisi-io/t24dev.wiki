@@ -1,4 +1,4 @@
-# T24 Programming - Syntax and Key features of InfoBasic
+# T24 Programming - Syntax and key features of InfoBasic
 
 ## Variables
 
