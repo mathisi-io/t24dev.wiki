@@ -2,7 +2,6 @@
 
 ![https://mathisi.io](./images/mathisi-logo.png)
 
-
 ## About this course
 
 The purpose of this course is to provide _to practical knowledge and skills on "T24 programming"_ to help professionals working with T24 core banking system start solving some real challenges.
