@@ -5,7 +5,7 @@
 - Declaration is not required
 - Assigned types during runtime:
 
-  - string
+  - strings
   - numbers
   - dynamic arrays
   - dimensional arrays
