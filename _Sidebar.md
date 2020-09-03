@@ -13,8 +13,8 @@
   * [Subroutines](https://github.com/mathisi-io/t24dev/wiki/Subroutines)
   * [Functions](https://github.com/mathisi-io/t24dev/wiki/Functions)
   * [Working with Files](https://github.com/mathisi-io/t24dev/wiki/Files)
-* OFS
-* Template Programming
-* T24 Integration with other Systems
+* [OFS](https://github.com/mathisi-io/t24dev/wiki/OFS)
+* [Template Programming](./Template-Programming)
+* [T24 Integration with other Systems](./Integration)
 
   
