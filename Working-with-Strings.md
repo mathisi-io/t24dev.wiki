@@ -1,3 +1,13 @@
+# Strings
+
+## Definition
+
+There are 3 ways of defining strings:
+
+- Single quote: `name = 'Joe Doe'`
+- Double quote: `company = "mathisi.io"`
+- backslashes: `address = \23, avenue de l'armée\`
+
 ## String Operations
 
 ### String concatenation
