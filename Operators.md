@@ -9,4 +9,13 @@
  * `age += 1` is equivalent to `age = age + 1`
  * _use these assignment operators when dealing with numbers_
 
+## Comparison Operators
+
+`EQ` or `=`
+`NE` or `<>` or `!` 
+`LT` or `<`
+`LE` or `<=`
+`GT` or `>`
+`GE` or `>=`
+
 
