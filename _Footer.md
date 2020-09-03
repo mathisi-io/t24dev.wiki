@@ -1,1 +1,1 @@
-[Web](https://mathisi.io)|[@mathisi_io](https://twitter.com/mathisi_io)
+[https://mathisi.io](https://mathisi.io)|[@mathisi_io](https://twitter.com/mathisi_io)
