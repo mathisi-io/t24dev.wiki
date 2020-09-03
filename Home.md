@@ -1,6 +1,7 @@
 # T24 Programming
 
-![https://mathisi.io](https://github.com/mathisi-io/t24dev/images/mathisi-logo.png)
+![https://mathisi.io](./images/mathisi-logo.png)
+
 
 ## About this course
 
