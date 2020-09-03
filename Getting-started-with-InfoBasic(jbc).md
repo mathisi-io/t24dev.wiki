@@ -1,6 +1,6 @@
-# T24 Programming
+# T24 Programming - Getting started with InfoBasic(jbc)
 
-## Lesson 1 - Getting started with InfoBasic(jbc)
+## Purpose
 
 The purpose of this lesson is to give you an overview on how T24 programming is done.
 
