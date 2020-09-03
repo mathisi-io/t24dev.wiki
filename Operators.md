@@ -11,11 +11,11 @@
 
 ## Comparison Operators
 
-`EQ` or `=`
-`NE` or `<>` or `!` 
-`LT` or `<`
-`LE` or `<=`
-`GT` or `>`
-`GE` or `>=`
+* `EQ` or `=`
+* `NE` or `<>` or `!` 
+* `LT` or `<`
+* `LE` or `<=`
+* `GT` or `>`
+* `GE` or `>=`
 
 
