@@ -1,4 +1,4 @@
-# Strings
+# Working with Strings
 
 ## Definition
 
