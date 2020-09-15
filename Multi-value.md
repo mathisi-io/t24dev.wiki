@@ -1,4 +1,4 @@
-# Multi-Value 
+# Multi-Value
 
 Consider the following example:
 
@@ -18,10 +18,10 @@ This is how we can represent these details in T24:
 3.3.1 PHONE.1: 0739000000
 ```
 
-```
+```basic
 'John Doe':@FM:'MTN Rwanda':@VM:'Airtel Rwanda':@VM:'0788000000':@SM:'0788111111':@VM:'0739000000'
 ```
 
 * We have one field for "Mobile Network Operator" which can have multiple values separated by `@VM` (`Value Mark`)
 * We have one field for "Phone number" denoted by `@SM` (`Sub-Value Mark`)
-* Here name are `Single Field`. The delimer is `@FM` or `@AM` (`Field Mark`) 
+* Here name are `Single Field`. The delimiter is `@FM` or `@AM` (`Field Mark`)
