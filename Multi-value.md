@@ -7,16 +7,7 @@ Consider the following example:
   * `MTN Rwanda`: `0788000000` and `0788111111`
   * `Airtel Rwanda`:`0739000000`
 
-This is how we can represent these details in T24:
-
-```t24
-1. NAME: John Doe
-2.1 MNO.1: MTN Rwanda
-2.2.1 PHONE.1: 0788000000
-2.2.2 PHONE.1: 0788111111
-3.1 MNO.1: Airtel Rwanda
-3.2.1 PHONE.1: 0739000000
-```
+This is how we can represent these details:
 
 ```basic
  customer = 'John Doe':@FM:'MTN Rwanda':@VM:'0788000000':@SM:'0788111111':@FM:'Airtel Rwanda':@VM:'0739000000'
