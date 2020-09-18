@@ -12,14 +12,14 @@ This is how we can represent these details in T24:
 ```t24
 1. NAME: John Doe
 2.1 MNO.1: MTN Rwanda
-3.1.1 PHONE.1: 0788000000
-3.2.1 PHONE.1: 0788111111
-2.2 MNO.1: Airtel Rwanda
-3.3.1 PHONE.1: 0739000000
+2.2.1 PHONE.1: 0788000000
+2.2.2 PHONE.1: 0788111111
+3.1 MNO.1: Airtel Rwanda
+3.2.1 PHONE.1: 0739000000
 ```
 
 ```basic
-'John Doe':@VM:'MTN Rwanda':@SM:'0788000000':@SM:'0788111111':@VM:'Airtel Rwanda':@SM:'0739000000'
+ customer = 'John Doe':@FM:'MTN Rwanda':@VM:'0788000000':@SM:'0788111111':@FM:'Airtel Rwanda':@VM:'0739000000'
 ```
 
 * We have one field for "Mobile Network Operator" which can have multiple values separated by `@VM` (`Value Mark`)
