@@ -14,11 +14,11 @@ There are 3 ways of defining strings:
 
 To concatenate strings we use `colon (:)`
 
-  ```basic
-  first_name = 'Joe' ; last_name = 'Doe'
-  full_name = fist_name : ' ': 'last_name
-  CRT full_name         ;* Joe Doe
-  ```
+```basic
+first_name = 'Joe' ; last_name = 'Doe'
+full_name = fist_name : ' ': 'last_name'
+CRT full_name         ;* Joe Doe
+```
 
 ### String Slicing
 
@@ -41,3 +41,4 @@ CRT UPCASE(name)        ;* JOHN SMITH
 CRT DOWNCASE("Value")   ;* value
 CRT LEN(name)           ;* 10
 CRT STR('A', 3)         ;* AAA
+```
