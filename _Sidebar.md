@@ -21,5 +21,5 @@
 * [OFS](./OFS)
 * [Template Programming](./Template-Programming)
 * [T24 Integration with other Systems](./Integration)
-
-  
+* T24 Business Training
+  * [Funds Transfer](./funds-transfer)
