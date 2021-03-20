@@ -16,7 +16,7 @@ To concatenate strings we use `colon (:)`
 
 ```basic
 first_name = 'Joe' ; last_name = 'Doe'
-full_name = fist_name : ' ': 'last_name'
+full_name = fist_name : ' ': last_name
 CRT full_name         ;* Joe Doe
 ```
 
