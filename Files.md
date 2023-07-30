@@ -27,3 +27,30 @@ PROGRAM MTD.ReadFile
 
 END
 ```
+
+## Writing text files
+
+Writing text files(txt, csv, etc) in info basic is done in 3 steps:
+
+1. Open file using `OPENSEQ`
+2. Write data to a file using `WRITESEQ`
+3. Close file using `CLOSESEQ`
+
+Let's write a simple logger in jBC
+
+```jbc
+SUBROUTINE MTD.Logger(in_data, out_err)
+    
+    err = ''
+    log_file = OCONV(DATE(), 'DG') : '.log'
+    log_line = OCONV(TIME(), 'MTS') : ' | ' : data
+
+    OPENSEQ '../bnk.log', log_file TO file_ptr THEN NULL
+    
+    WRITESEQ log_line APPEND TO file_ptr ELSE err = 'Failed to write to ' : log_file
+
+    CLOSESEQ file_ptr
+
+    RETURN
+END
+```
